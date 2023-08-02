@@ -1,6 +1,6 @@
 Replying to: https://github.com/Blockstream/Jade/issues/67#issuecomment-1572153756
 
-may I know how the entropy is created for generating the seed phrase, where is the code located in Jade repo?
+> may I know how the entropy is created for generating the seed phrase, where is the code located in Jade repo?  
 samsam380 reacted with thumbs up emoji
 samsam380 reacted with heart emoji
 
