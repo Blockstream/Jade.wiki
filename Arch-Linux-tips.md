@@ -26,3 +26,5 @@ this can be solved by installing bluez & bluez-utils:
 ```
 sudo pacman -S bluez bluez-utils
 ```
+
+[Thanks pythcoiner - see https://github.com/Blockstream/Jade/issues/120]
