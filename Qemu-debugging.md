@@ -1,4 +1,4 @@
-Many thanks to @trevarj for the below tips on debugging with qemu (see #225)
+Many thanks to @trevarj for the below tips on debugging with qemu (see https://github.com/Blockstream/Jade/issues/225)
 ```
 #!/bin/sh
 # Must be at toplevel of jade/
